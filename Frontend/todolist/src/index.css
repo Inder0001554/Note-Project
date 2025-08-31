@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@plugin "daisyui"  {
+     themes: synthwave, halloween, halloween, wireframe, pastel, cmyk, coffee, night, abyss, lemonade, autumn, lofi, luxury, silk, nord, winter, cyberpunk, emerald, forest;
+ }
